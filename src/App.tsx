@@ -219,6 +219,52 @@ export default function App() {
 
       <main className="pt-24 pb-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-24">
         
+        {/* Developer Profile */}
+        <section id="developer" className="bg-gradient-to-br from-emerald-600 to-teal-700 text-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl relative overflow-hidden">
+          <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-32 -mt-32 blur-3xl" />
+          <div className="absolute bottom-0 left-0 w-64 h-64 bg-black/10 rounded-full -ml-32 -mb-32 blur-3xl" />
+          
+          <div className="relative flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            <div className="shrink-0">
+              <div className="w-40 h-40 rounded-3xl overflow-hidden border-4 border-white/20 shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
+                <img 
+                  src="https://i.ibb.co.com/6R4KyBm9/1000016624.webp" 
+                  alt="মোঃ সাখাওয়াত" 
+                  className="w-full h-full object-cover"
+                  referrerPolicy="no-referrer"
+                />
+              </div>
+            </div>
+            <div className="text-center md:text-left space-y-4">
+              <div className="space-y-1">
+                <h2 className="text-3xl font-bold">মোঃ সাখাওয়াত</h2>
+                <p className="text-emerald-100 font-medium">ডিপ্লোমা ইন ইঞ্জিনিয়ারিং</p>
+              </div>
+              <div className="space-y-2 text-emerald-50/80">
+                <p className="flex items-center justify-center md:justify-start gap-2">
+                  <BookOpen className="w-4 h-4" /> চাঁপাইনবাবগঞ্জ পলিটেকনিক ইনস্টিটিউট
+                </p>
+                <p className="max-w-xl italic">
+                  "আমার লক্ষ্য হলো প্রযুক্তিগত দক্ষতা ব্যবহার করে মানুষের সেবা করা এবং সমাজের উন্নয়নে অবদান রাখা।"
+                </p>
+              </div>
+              <div className="flex items-center justify-center md:justify-start gap-4 pt-4">
+                <button className="px-6 py-2 bg-white text-emerald-700 rounded-full font-bold hover:bg-emerald-50 transition-colors text-sm">
+                  যোগাযোগ করুন
+                </button>
+                <div className="flex gap-3">
+                  {/* Social Icons Placeholder */}
+                  {[1, 2, 3].map(i => (
+                    <div key={i} className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 cursor-pointer transition-colors">
+                      <User className="w-5 h-5" />
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Hero & Countdown */}
         <section id="countdown" className="text-center space-y-8">
           <motion.div 
@@ -493,53 +539,6 @@ export default function App() {
             </div>
           </section>
         </div>
-
-        {/* Developer Profile */}
-        <section id="developer" className="bg-gradient-to-br from-emerald-600 to-teal-700 text-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl relative overflow-hidden">
-          <div className="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-32 -mt-32 blur-3xl" />
-          <div className="absolute bottom-0 left-0 w-64 h-64 bg-black/10 rounded-full -ml-32 -mb-32 blur-3xl" />
-          
-          <div className="relative flex flex-col md:flex-row items-center gap-8 md:gap-12">
-            <div className="shrink-0">
-              <div className="w-40 h-40 rounded-3xl overflow-hidden border-4 border-white/20 shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500">
-                <img 
-                  src="https://i.ibb.co.com/6R4KyBm9/1000016624.webp" 
-                  alt="মোঃ সাখাওয়াত" 
-                  className="w-full h-full object-cover"
-                  referrerPolicy="no-referrer"
-                />
-              </div>
-            </div>
-            <div className="text-center md:text-left space-y-4">
-              <div className="space-y-1">
-                <h2 className="text-3xl font-bold">মোঃ সাখাওয়াত</h2>
-                <p className="text-emerald-100 font-medium">ডিপ্লোমা ইন ইঞ্জিনিয়ারিং</p>
-              </div>
-              <div className="space-y-2 text-emerald-50/80">
-                <p className="flex items-center justify-center md:justify-start gap-2">
-                  <BookOpen className="w-4 h-4" /> চাঁপাইনবাবগঞ্জ পলিটেকনিক ইনস্টিটিউট
-                </p>
-                <p className="max-w-xl italic">
-                  "আমার লক্ষ্য হলো প্রযুক্তিগত দক্ষতা ব্যবহার করে মানুষের সেবা করা এবং সমাজের উন্নয়নে অবদান রাখা।"
-                </p>
-              </div>
-              <div className="flex items-center justify-center md:justify-start gap-4 pt-4">
-                <button className="px-6 py-2 bg-white text-emerald-700 rounded-full font-bold hover:bg-emerald-50 transition-colors text-sm">
-                  যোগাযোগ করুন
-                </button>
-                <div className="flex gap-3">
-                  {/* Social Icons Placeholder */}
-                  {[1, 2, 3].map(i => (
-                    <div key={i} className="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 cursor-pointer transition-colors">
-                      <User className="w-5 h-5" />
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
       </main>
 
       {/* Footer */}
@@ -547,8 +546,11 @@ export default function App() {
         <div className="flex items-center justify-center gap-2 text-emerald-600 font-bold">
           <Moon className="w-5 h-5" /> রমজান কারীম ২০২৬
         </div>
-        <p className="text-sm text-slate-500">
-          © ২০২৬ সর্বস্বত্ব সংরক্ষিত। উম্মাহর জন্য ভালোবাসার সাথে তৈরি।
+        <p className="text-sm text-slate-500 font-bold uppercase tracking-widest">
+          Made by SAKHAWAT
+        </p>
+        <p className="text-xs text-slate-400">
+          © ২০২৬ সর্বস্বত্ব সংরক্ষিত।
         </p>
       </footer>
 
